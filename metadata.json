@@ -1,0 +1,6 @@
+{
+  "name": "Nooraya",
+  "description": "Islamic companion app with accurate prayer times, Qibla compass, Quran reader and audio reciters, Hadith library, Duas and Azkar, 99 Names of Allah, and Sukoon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
